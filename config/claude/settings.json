@@ -88,11 +88,6 @@
       "Bash(gh auth status:*)"
     ],
     "ask": [
-      "Bash(git branch -d:*)",
-      "Bash(git branch -D:*)",
-      "Bash(git branch --delete:*)",
-      "Bash(git worktree remove:*)",
-      "Bash(git worktree prune:*)",
       "Bash(git remote add:*)",
       "Bash(git remote remove:*)",
       "Bash(git remote rm:*)",
