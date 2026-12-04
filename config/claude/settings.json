@@ -142,17 +142,7 @@
   },
   "enabledPlugins": {
     "ruby-lsp@claude-plugins-official": true,
-    "superpowers@claude-plugins-official": true,
-    "plannotator@plannotator": true,
-    "plannotator-run@plannotator": true
-  },
-  "extraKnownMarketplaces": {
-    "plannotator": {
-      "source": {
-        "source": "github",
-        "repo": "backnotprop/plannotator"
-      }
-    }
+    "superpowers@claude-plugins-official": true
   },
   "alwaysThinkingEnabled": true,
   "effortLevel": "high",
