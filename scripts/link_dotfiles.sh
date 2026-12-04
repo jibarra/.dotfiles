@@ -34,28 +34,23 @@ ln -F -s ~/.dotfiles/config/zed/keymap.json ~/.config/zed/keymap.json
 mkdir ~/.dotfiles/backups/"${now}"/claude
 mv ~/.claude/CLAUDE.md ~/.dotfiles/backups/"${now}"/claude
 mv ~/.claude/settings.json ~/.dotfiles/backups/"${now}"/claude
-mv ~/.claude/commands ~/.dotfiles/backups/"${now}"/claude
-mv ~/.claude/hooks ~/.dotfiles/backups/"${now}"/claude
 mv ~/.claude/skills ~/.dotfiles/backups/"${now}"/claude
 mv ~/.claude/agents ~/.dotfiles/backups/"${now}"/claude
 mkdir ~/.claude
 ln -F -s ~/.dotfiles/config/ai_coding_harness/AGENTS.md ~/.claude/CLAUDE.md
 ln -F -s ~/.dotfiles/config/claude/settings.json ~/.claude/settings.json
-ln -F -s ~/.dotfiles/config/claude/commands ~/.claude/commands
-ln -F -s ~/.dotfiles/config/claude/hooks ~/.claude/hooks
 ln -F -s ~/.dotfiles/config/ai_coding_harness/skills ~/.claude/skills
 ln -F -s ~/.dotfiles/config/claude/agents ~/.claude/agents
 
 # Codex config
 mkdir -p ~/.dotfiles/backups/"${now}"/codex
 mkdir -p ~/.codex ~/.agents
-for item in AGENTS.md hooks.json agents; do
+for item in AGENTS.md agents; do
   if [[ -e ~/.codex/$item || -L ~/.codex/$item ]]; then
     mv ~/.codex/$item ~/.dotfiles/backups/"${now}"/codex
   fi
 done
 ln -F -s ~/.dotfiles/config/ai_coding_harness/AGENTS.md ~/.codex/AGENTS.md
-ln -F -s ~/.dotfiles/config/codex/hooks.json ~/.codex/hooks.json
 ln -F -s ~/.dotfiles/config/codex/agents ~/.codex/agents
 
 # Codex reads the same shared skills through ~/.agents/skills.
