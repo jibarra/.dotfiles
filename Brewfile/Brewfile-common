@@ -1,6 +1,8 @@
 # Command line applications
 # Core
 brew "coreutils"
+brew "ffmpeg"
+brew "gh"
 brew "git"
 brew "git-extras"
 brew "grep"
@@ -27,6 +29,7 @@ cask "karabiner-elements"
 cask "obsidian"
 cask "rectangle"
 cask "sublime-text"
+cask "t3-code"
 cask "visual-studio-code"
 cask "zed"
 cask "zoom"
