@@ -35,7 +35,7 @@ For large diffs, don't paste the whole thing into the orchestrator prompt — le
 
 ## Step 3: Launch the orchestrator
 
-Launch the `reviewer-orchestrator` agent as a subagent (the `Task` tool in opencode, the `Agent` tool in Claude Code, or Codex's subagent tool). In the prompt, include:
+Launch the `reviewer-orchestrator` agent as a subagent (the `Agent` tool in Claude Code or Codex's subagent tool). In the prompt, include:
 
 - The resolved scope (e.g., "Review the diff from `git diff main...HEAD` on branch `jibarra/foo`")
 - The context package from Step 2

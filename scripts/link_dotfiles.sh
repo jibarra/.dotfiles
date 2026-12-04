@@ -46,20 +46,6 @@ ln -F -s ~/.dotfiles/config/claude/hooks ~/.claude/hooks
 ln -F -s ~/.dotfiles/config/ai_coding_harness/skills ~/.claude/skills
 ln -F -s ~/.dotfiles/config/claude/agents ~/.claude/agents
 
-# opencode config
-mkdir ~/.dotfiles/backups/"${now}"/opencode
-mv ~/.config/opencode/opencode.jsonc ~/.dotfiles/backups/"${now}"/opencode
-mv ~/.config/opencode/tui.json ~/.dotfiles/backups/"${now}"/opencode
-mv ~/.config/opencode/plugin.json ~/.dotfiles/backups/"${now}"/opencode
-mv ~/.config/opencode/opencode-notifier.json ~/.dotfiles/backups/"${now}"/opencode
-mkdir ~/.config/opencode
-ln -F -s ~/.dotfiles/config/opencode/opencode.jsonc ~/.config/opencode/opencode.jsonc
-ln -F -s ~/.dotfiles/config/opencode/tui.json ~/.config/opencode/tui.json
-ln -F -s ~/.dotfiles/config/opencode/plugin.json ~/.config/opencode/plugin.json
-ln -F -s ~/.dotfiles/config/opencode/opencode-notifier.json ~/.config/opencode/opencode-notifier.json
-mkdir ~/.config/opencode/plugins
-ln -F -s ~/.dotfiles/config/opencode/plugins/notifier-path-resolver.js ~/.config/opencode/plugins/notifier-path-resolver.js
-
 # Codex config
 mkdir -p ~/.dotfiles/backups/"${now}"/codex
 mkdir -p ~/.codex ~/.agents
@@ -72,7 +58,7 @@ ln -F -s ~/.dotfiles/config/ai_coding_harness/AGENTS.md ~/.codex/AGENTS.md
 ln -F -s ~/.dotfiles/config/codex/hooks.json ~/.codex/hooks.json
 ln -F -s ~/.dotfiles/config/codex/agents ~/.codex/agents
 
-# Codex and opencode read the same shared skills through ~/.agents/skills.
+# Codex reads the same shared skills through ~/.agents/skills.
 mkdir -p ~/.dotfiles/backups/"${now}"/agents
 if [[ -e ~/.agents/skills || -L ~/.agents/skills ]]; then
   mv ~/.agents/skills ~/.dotfiles/backups/"${now}"/agents

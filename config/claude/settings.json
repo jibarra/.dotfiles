@@ -102,9 +102,7 @@
     "defaultMode": "auto",
     "additionalDirectories": [
       "~/.dotfiles/config/claude",
-      "~/.dotfiles/config/opencode",
-      "~/.claude",
-      "~/.config/opencode"
+      "~/.claude"
     ]
   },
   "model": "opus[1m]",

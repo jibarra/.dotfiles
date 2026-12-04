@@ -57,7 +57,7 @@ Once scope is confirmed, generate two independent plans in parallel and reconcil
 
 In a **single message**, do both:
 - Draft your own plan in this session (enter plan mode first if your harness has one).
-- In parallel, spawn the planning subagent — `generic-coding-changes-planner` (opencode or Codex) or the `Plan` agent (Claude Code) — passing the same scope summary, working directory, and any constraints from Step 4.
+- In parallel, spawn the planning subagent — `generic-coding-changes-planner` (Codex) or the `Plan` agent (Claude Code) — passing the same scope summary, working directory, and any constraints from Step 4.
 
 When both plans return, compare them:
 - Where they agree → strong signal, lock it in.
