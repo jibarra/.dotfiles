@@ -40,7 +40,6 @@
       "Bash(ps:*)",
       "Bash(jq:*)",
       "Bash(bat:*)",
-      "Bash(printenv:*)",
       "Bash(shasum:*)",
       "Bash(md5:*)",
       "Bash(sed:*)",
@@ -89,11 +88,18 @@
       "Bash(gh auth status:*)"
     ],
     "ask": [
-      "Bash(find:*)",
-      "Bash(fd:*)",
-      "Bash(rm:*)"
+      "Bash(git branch -d:*)",
+      "Bash(git branch -D:*)",
+      "Bash(git branch --delete:*)",
+      "Bash(git worktree remove:*)",
+      "Bash(git worktree prune:*)",
+      "Bash(git remote add:*)",
+      "Bash(git remote remove:*)",
+      "Bash(git remote rm:*)",
+      "Bash(git remote rename:*)",
+      "Bash(git remote set-url:*)"
     ],
-    "defaultMode": "plan",
+    "defaultMode": "auto",
     "additionalDirectories": [
       "~/.dotfiles/config/claude",
       "~/.dotfiles/config/opencode",
@@ -137,7 +143,8 @@
   "enabledPlugins": {
     "ruby-lsp@claude-plugins-official": true,
     "superpowers@claude-plugins-official": true,
-    "plannotator@plannotator": true
+    "plannotator@plannotator": true,
+    "plannotator-run@plannotator": true
   },
   "extraKnownMarketplaces": {
     "plannotator": {
@@ -149,6 +156,17 @@
   },
   "alwaysThinkingEnabled": true,
   "effortLevel": "high",
+  "skipWorkflowUsageWarning": true,
   "theme": "auto",
-  "agentPushNotifEnabled": true
+  "agentPushNotifEnabled": true,
+  "autoMode": {
+    "allow": [
+      "$defaults",
+      "Bash(rm:*) when every target path resolves inside the current git repository (or its worktrees) or the session scratchpad directory"
+    ],
+    "soft_deny": [
+      "$defaults",
+      "Bash(rm:*) or any other deletion (find -delete, rsync --delete, etc.) targeting a path outside the current git repository and the session scratchpad — including ~, /, absolute paths elsewhere, and paths that escape via .., symlinks, or unexpanded variables"
+    ]
+  }
 }
